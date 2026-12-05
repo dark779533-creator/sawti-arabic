@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>صوتي | استوديو الصوت العربي</title>
+<style>
+:root{--bg:#0b1220;--panel:#111d2e;--panel2:#0c1727;--line:#263b53;--txt:#f4f7fb;--muted:#a9b8ca;--mint:#55d6b5;--mint2:#2ca88e;--red:#ffb4a9}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1d3c50 0,transparent 42%),var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;min-height:100vh}
+.shell{max-width:980px;margin:auto;padding:24px 16px 55px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:24px}.brand{display:flex;align-items:center;gap:13px}.mark{width:52px;height:52px;border-radius:17px;background:linear-gradient(145deg,#6ce4c4,#218b83);display:grid;place-items:center;font-size:27px;box-shadow:0 10px 30px #2ca88e35}.brand h1{font-size:23px;margin:0;letter-spacing:-.5px}.brand p{font-size:12px;color:var(--muted);margin:3px 0 0}.tag{border:1px solid #31506a;color:#b9d6e1;padding:7px 11px;border-radius:30px;font-size:11px;white-space:nowrap}
+.hero{padding:25px 22px;border:1px solid #2a465e;border-radius:22px;background:linear-gradient(120deg,#152b3d,#102033);margin-bottom:16px}.eyebrow{color:var(--mint);font-size:12px;font-weight:700}.hero h2{font-size:clamp(23px,5vw,34px);line-height:1.35;margin:8px 0}.hero p{color:#b7c7d7;font-size:14px;line-height:1.8;margin:0;max-width:650px}
+.card{background:#111d2e;border:1px solid var(--line);border-radius:20px;padding:19px;margin:14px 0;box-shadow:0 15px 45px #0002}.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.cardhead h3{font-size:16px;margin:0}.sub{font-size:12px;color:var(--muted)}
+textarea{display:block;width:100%;min-height:210px;resize:vertical;background:#091626;border:1px solid #314963;border-radius:15px;color:var(--txt);padding:16px;font:17px/1.95 system-ui,Tahoma;outline:none}textarea:focus,select:focus{border-color:var(--mint);box-shadow:0 0 0 3px #55d6b51c}.meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:11px;margin-top:9px}
+.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:19px}.field label{display:block;font-size:12px;color:#c7d4e1;font-weight:700;margin-bottom:8px}.field select{width:100%;background:#091626;color:var(--txt);border:1px solid #314963;border-radius:12px;padding:12px;font:14px system-ui}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}button{border:0;border-radius:13px;padding:13px 17px;font:700 14px system-ui;cursor:pointer;transition:.15s}button:disabled{opacity:.5;cursor:wait}.primary{background:linear-gradient(135deg,#61dfbd,#36b89d);color:#05271f;flex:1}.ghost{background:#23364b;border:1px solid #3a526b;color:#edf5fb}.quiet{background:transparent;color:#b9c8d7;border:1px solid #344b64}
+.status{padding:12px 14px;margin-top:15px;border-radius:12px;background:#091626;border:1px solid #2b4058;color:#b9c8d7;font-size:12px;line-height:1.7}.status.good{color:#a9f0dc;border-color:#286957}.status.bad{color:var(--red);border-color:#70464d}
+.progress{height:6px;border-radius:20px;background:#26384d;margin-top:12px;overflow:hidden;display:none}.progress span{display:block;height:100%;width:0;background:var(--mint);transition:width .2s}
+#results{display:none}.clip{padding:14px;background:#0b1727;border:1px solid #2a4059;border-radius:15px;margin-top:11px}.cliptop{display:flex;justify-content:space-between;gap:8px;align-items:center}.cliptop b{font-size:13px}.cliptop small{color:var(--muted);font-size:11px}.clip p{font-size:12px;color:#b7c6d5;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;margin:9px 0}.clip audio{width:100%;height:39px}.clip .actions{margin-top:8px}.clip button{padding:10px 12px;font-size:12px;flex:1}
+.note{font-size:11px;color:#91a3b8;line-height:1.9;margin:17px 2px}.foot{text-align:center;color:#73869d;font-size:11px;margin-top:28px}
+@media(max-width:620px){.controls{grid-template-columns:1fr 1fr}.controls .field:last-child{grid-column:1/-1}.tag{display:none}.hero{padding:21px 17px}.card{padding:15px}.shell{padding-top:17px}}
+</style></head>
+<body><main class="shell">
+<header class="top"><div class="brand"><div class="mark">🎙</div><div><h1>صوتي</h1><p>استوديو تحويل النص العربي إلى صوت</p></div></div><span class="tag">ARABIC VOICE STUDIO</span></header>
+<section class="hero"><div class="eyebrow">استوديو صوتي مبسّط</div><h2>حوّل كلماتك إلى صوت عربي</h2><p>اكتب نصك، جهّز المقاطع الصوتية، استمع إليها ثم احفظها على جهازك. صُمّم لقصصك القصيرة والتعليق الصوتي.</p></section>
+<section class="card">
+<div class="cardhead"><h3>النص المراد تحويله</h3><span class="sub">يدعم النصوص الطويلة</span></div>
+<textarea id="text" placeholder="اكتب قصتك هنا...&#10;&#10;مثال: في يوم من الأيام، قرر أحمد أن يحفر بئراً في أرضه."></textarea>
+<div class="meta"><span id="counter">0 حرف</span><span>قسّم النص تلقائياً إلى مقاطع</span></div>
+<div class="controls">
+<div class="field"><label for="speed">سرعة الإلقاء</label><select id="speed"><option value="0.85">هادئة</option><option value="1" selected>طبيعية</option><option value="1.1">سريعة</option></select></div>
+<div class="field"><label for="style">أسلوب الأداء</label><select id="style"><option value="standard">قياسي</option><option value="slow">سرد هادئ</option></select></div>
+<div class="field"><label for="chunk">طول المقطع</label><select id="chunk"><option value="160">قصير</option><option value="200" selected>متوسط</option><option value="240">طويل</option></select></div>
+</div>
+<div class="actions"><button id="generate" class="primary">✦ إنشاء الصوت</button><button id="clear" class="ghost">مسح النص</button></div>
+<div class="progress" id="progress"><span id="bar"></span></div><div class="status" id="status">جاهز. اكتب نصاً ثم اضغط «إنشاء الصوت».</div>
+</section>
+<section class="card" id="results"><div class="cardhead"><h3>النتائج الصوتية</h3><span class="sub" id="resultCount"></span></div><div id="clips"></div></section>
+<p class="note">تنبيه: يحتاج التطبيق إلى الإنترنت. جودة النطق تعتمد على محرّك الصوت، وقد لا ينطق الأسماء والكلمات النادرة أو التشكيل بالطريقة المطلوبة دائماً. راجع التسجيل قبل استخدامه في فيديو منشور. تُرسل المقاطع النصية إلى خدمة تحويل الصوت لتوليد التسجيل.</p>
+<footer class="foot">صوتي — أداة مستقلة لتحويل النص العربي إلى صوت</footer>
+</main>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id);let audios=[],busy=false;
+$('text').addEventListener('input',()=>{$('counter').textContent=$('text').value.length+' حرف';});
+function status(s,type=''){$('status').textContent=s;$('status').className='status '+type;}
+function splitText(s,max){const words=s.replace(/\s+/g,' ').trim().split(' '),out=[];let part='';for(const w of words){if((part+' '+w).trim().length>max&&part){out.push(part);part=w;}else part+=(part?' ':'')+w;}if(part)out.push(part);return out;}
+async function makeAudio(text){const res=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,lang:'ar'})});if(!res.ok){let msg='تعذّر إنشاء الصوت';try{const j=await res.json();msg=j.error||msg;}catch{}throw new Error(msg);}return URL.createObjectURL(await res.blob());}
+function download(blobUrl,n){const a=document.createElement('a');a.href=blobUrl;a.download='sawti-arabic-'+String(n).padStart(2,'0')+'.mp3';document.body.appendChild(a);a.click();a.remove();}
+$('generate').addEventListener('click',async()=>{if(busy)return;const raw=$('text').value.trim();if(!raw){status('اكتب النص أولاً.','bad');$('text').focus();return;}busy=true;$('generate').disabled=true;$('generate').textContent='جارٍ إنشاء الصوت...';$('results').style.display='none';$('clips').innerHTML='';audios.forEach(a=>URL.revokeObjectURL(a));audios=[];
+const chunks=splitText(raw,Number($('chunk').value));$('progress').style.display='block';$('bar').style.width='0%';let failed=false;
+try{for(let i=0;i<chunks.length;i++){status(`جارٍ إنشاء المقطع ${i+1} من ${chunks.length}...`);const url=await makeAudio(chunks[i]);audios.push(url);const item=document.createElement('article');item.className='clip';const top=document.createElement('div');top.className='cliptop';const b=document.createElement('b');b.textContent='المقطع '+(i+1);const sm=document.createElement('small');sm.textContent=chunks[i].length+' حرف';top.append(b,sm);const p=document.createElement('p');p.textContent=chunks[i];const audio=document.createElement('audio');audio.controls=true;audio.src=url;const actions=document.createElement('div');actions.className='actions';const save=document.createElement('button');save.className='primary';save.textContent='⬇ حفظ MP3';save.addEventListener('click',()=>download(url,i+1));actions.append(save);item.append(top,p,audio,actions);$('clips').append(item);$('bar').style.width=((i+1)/chunks.length*100)+'%';}
+$('results').style.display='block';$('resultCount').textContent=chunks.length+' مقطع';status('اكتمل إنشاء الصوت. استمع إلى المقاطع ثم احفظ كل مقطع بصيغة MP3.','good');
+}catch(e){failed=true;status('لم يكتمل إنشاء الصوت: '+e.message+' — تحقق من الاتصال ثم حاول مجدداً.','bad');}
+finally{busy=false;$('generate').disabled=false;$('generate').textContent='✦ إنشاء الصوت';if(failed&&audios.length){$('results').style.display='block';$('resultCount').textContent=audios.length+' مقطع جاهز';}}
+});
+$('clear').addEventListener('click',()=>{$('text').value='';$('counter').textContent='0 حرف';$('results').style.display='none';$('clips').innerHTML='';audios.forEach(a=>URL.revokeObjectURL(a));audios=[];$('bar').style.width='0%';$('progress').style.display='none';status('تم مسح النص.');});
+})();
+</script></body></html>
